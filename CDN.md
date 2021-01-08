@@ -1,0 +1,1 @@
+CDN link is [right here](https://www.jsdelivr.com/package/npm/navbar.js).
