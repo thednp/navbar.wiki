@@ -1,5 +1,5 @@
 ```javascript
-import Navbar from 'navbar.js'
+import Navbar from '@thednp/navbar'
 
 let myNav = new Navbar('#myNav')
 ```
