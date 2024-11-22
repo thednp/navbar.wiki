@@ -6,4 +6,4 @@ Sections:
 * [Browser Usage](https://github.com/thednp/navbar.js/wiki/Usage)
 * [ES6+ Example](https://github.com/thednp/navbar.js/wiki/ES6)
 * [Node.js Example](https://github.com/thednp/navbar.js/wiki/Node.js)
-* [Build Tools](https://github.com/thednp/navbar.js/wiki/Build-Tools)
+* [Tools](https://github.com/thednp/navbar.js/wiki/Tools)
